@@ -1,16 +1,35 @@
-## Hi there 👋
 
-<!--
-**tristantravisbacani/tristantravisbacani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Tristan Travis A. Bacani! 👋
 
-Here are some ideas to get you started:
+## 👨‍💻 About Me
+I am an Computer Science student passionate about technology, programming, and database management. I enjoy learning new skills and solving problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Education
+
+
+- Bachelor of Science in Computer Science
+- New Era University
+
+
+## 📜 Certifications
+- [Oracle Cloud Infrastructure 2023 AI Certified Foundations Associate](YOUR_CERTIFICATE_LINK)
+- [Oracle Cloud Data Management 2023 Certified Foundations Associate](YOUR_CERTIFICATE_LINK)
+- [Oracle Cloud Infrastructure 2023 Certified Foundations Associate](YOUR_CERTIFICATE_LINK)
+- [SQL and Relational Databases 101](YOUR_CERTIFICATE_LINK)
+
+## 💻 Skill Sets
+
+| Category | Skills |
+|---|---|
+| Programming Languages | Java, JavaScript |
+| Databases | IBM DB2 Cloud |
+| Tools & Technologies | Lucidchart, Jaspersoft Studio, Eclipse, HTML |
+
+## 📬 Connect With Me
+- **LinkedIn:** [My LinkedIn Profile](YOUR_LINKEDIN_LINK)
+- **Email:** tristanbacani5@gmail.com
+
+---
+
+⭐ *Thanks for visiting my profile!*
+
