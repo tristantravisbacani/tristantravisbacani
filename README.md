@@ -26,7 +26,7 @@ I am an Computer Science student passionate about technology, programming, and d
 | Tools & Technologies | Lucidchart, Jaspersoft Studio, Eclipse, HTML |
 
 ## 📬 Connect With Me
-- **LinkedIn:** Tristan Bacani(YOUR_LINKEDIN_LINK)
+- **LinkedIn:** [Tristan Bacani](https://www.linkedin.com/in/tristan-bacani-ba7855455?utm_source=share_via&utm_content=profile&utm_medium=member_ios)
 - **Email:** tristanbacani5@gmail.com
 
 ---
