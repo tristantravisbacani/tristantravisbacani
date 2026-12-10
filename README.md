@@ -14,8 +14,8 @@ I am an Computer Science student passionate about technology, programming, and d
 ## 📜 Certifications
 - [Oracle Cloud Infrastructure 2023 AI Certified Foundations Associate](YOUR_CERTIFICATE_LINK)
 - [Oracle Cloud Data Management 2023 Certified Foundations Associate](YOUR_CERTIFICATE_LINK)
-- [Oracle Cloud Infrastructure 2023 Certified Foundations Associate](YOUR_CERTIFICATE_LINK)
-- [SQL and Relational Databases 101](YOUR_CERTIFICATE_LINK)
+- [Oracle Cloud Infrastructure 2023 Certified Foundations Associate](https://catalog-education.oracle.com/ords/certview/sharebadge?id=43E951701D1D67C5EB3B36C165DBB07B205D6C586B521408A8B1783A678AF71D)
+- [SQL and Relational Databases 101](https://courses.cognitiveclass.ai/certificates/8f9b6bad47354aa385df01a10b38cabd)
 
 ## 💻 Skill Sets
 
