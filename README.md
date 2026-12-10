@@ -31,5 +31,5 @@ I am an Computer Science student passionate about technology, programming, and d
 
 ---
 
-⭐ *Thanks for visiting my profile!*
+💻 You've reached the end of my profile, but my coding journey never stops. See you in the next commit!
 
